@@ -1,0 +1,145 @@
+%----------------------------------------------------------------------------------------
+%	1-PAGE INDUSTRY / SWE & AI RESUME - SAPTARSHI SADHU
+%	ATS-Friendly, Single-Column, No Photo (Google / Tech Internships / Engineering Roles)
+%	Copyright (c) 2026 Saptarshi Sadhu. All Rights Reserved.
+%----------------------------------------------------------------------------------------
+\documentclass[9.5pt,a4paper]{article}
+
+\usepackage[top=0.38in, bottom=0.38in, left=0.48in, right=0.48in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[
+    colorlinks=true,
+    urlcolor=accent,
+    linkcolor=accent,
+    pdfauthor={Saptarshi Sadhu},
+    pdftitle={Resume - Saptarshi Sadhu (SWE and AI-ML)},
+    pdfsubject={1-Page Industry and Software Engineering Resume}
+]{hyperref}
+
+\definecolor{ink}{HTML}{14181F}
+\definecolor{muted}{HTML}{4A5568}
+\definecolor{accent}{RGB}{36, 92, 152}
+\definecolor{rulegray}{HTML}{CBD5E1}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{1.0}
+
+\titleformat{\section}{\fontsize{10}{12}\selectfont\bfseries\color{accent}}{}{0em}{\MakeUppercase}[\vspace{-5.5pt}\color{rulegray}\rule{\linewidth}{0.7pt}\vspace{1.5pt}]
+\titlespacing*{\section}{0pt}{6pt}{2.5pt}
+
+\setlist[itemize]{leftmargin=1.15em, itemsep=1.2pt, topsep=1.2pt, parsep=0pt}
+
+\newcommand{\entryhead}[4]{%
+  \noindent\textbf{\color{ink}#1} \hfill \textbf{\small\color{muted}#2}\\
+  \textit{\small\color{muted}#3} \hfill \textit{\small\color{muted}#4}\vspace{0.5pt}
+}
+
+\begin{document}
+\color{ink}
+\fontsize{9.2}{11.0}\selectfont
+
+%----------------------------------------------------------------------------------------
+%	HEADER (Clean, ATS-Friendly, No Photo)
+%----------------------------------------------------------------------------------------
+\begin{center}
+  {\fontsize{18}{20}\selectfont\bfseries Saptarshi Sadhu}\\[2pt]
+  {\small\color{muted}
+    Kolkata / Bengaluru, India \ \textbar\ \
+    \href{tel:+919432772854}{+91-9432772854} \ \textbar\ \
+    \href{mailto:saptarshisadhuofficial@gmail.com}{saptarshisadhuofficial@gmail.com}\\[1pt]
+    \href{https://saptarshisadhu.co.in}{saptarshisadhu.co.in} \ \textbar\ \
+    \href{https://github.com/SAPTARSHI-coder}{github.com/SAPTARSHI-coder} \ \textbar\ \
+    \href{https://linkedin.com/in/saptarshi-sadhu}{linkedin.com/in/saptarshi-sadhu} \ \textbar\ \
+    \href{https://orcid.org/0009-0009-7505-1973}{ORCID: 0009-0009-7505-1973}
+  }
+\end{center}
+\vspace{-4pt}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION
+%----------------------------------------------------------------------------------------
+\section{Education}
+\entryhead{Adamas University}{Aug 2024 -- Jun 2028 (Expected)}{B.Tech CSE (AI \& Machine Learning) \ \textbar\ \ \textbf{CGPA: 9.24 / 10.00} (4 semesters)}{Kolkata, India}\\
+{\small\textit{Coursework:} Data Structures \& Algorithms, Machine Learning, Artificial Intelligence, Operating Systems, DBMS, Computer Networks, Discrete Math, Probability \& Statistics, Linear Algebra.}
+
+%----------------------------------------------------------------------------------------
+%	EXPERIENCE
+%----------------------------------------------------------------------------------------
+\section{Experience}
+
+\entryhead{Research Intern -- Dept. of Electronic Systems Engineering (DESE, ZEN Lab)}{Oct 2026 -- Present}{Indian Institute of Science (IISc) Bengaluru \ (Full-time, on-site: Oct 2026 -- Apr 2027)}{Bengaluru, India}
+\begin{itemize}
+  \item Architecting deterministic, ontology- and knowledge-graph-driven \textbf{Edge-AI} pipelines over urban traffic camera streams (UVH-26) for event-driven semantic reasoning and multi-intersection upstream congestion gatekeeping.
+  \item Engineered a multi-format document-to-ontology-to-graph pipeline benchmarked with local LLMs (Qwen, Gemma via Ollama) on dual NVIDIA RTX 2080 Ti lab GPUs and mapped clinical ontology standards (ICD-11, SNOMED CT, LOINC, PrimeKG).
+  \item Designing low-bandwidth semantic communication and reproducible IoT pollution/mobility sensing workflows for edge devices.
+\end{itemize}
+
+\vspace{2.5pt}
+\entryhead{Lead Maintainer \& Systems Architect -- EaseMotion CSS (GSSoC 2026)}{Mar 2026 -- Present}{Open-Source Maintainer \ \textbar\ \ \href{https://github.com/SAPTARSHI-coder/EaseMotion-css}{github.com/SAPTARSHI-coder/EaseMotion-css}}{Remote}
+\begin{itemize}
+  \item Scaled an open-source CSS framework to \textbf{43,900+ merged PRs, 103,000+ commits, and 980+ contributors} (1,028 unique authors); ranked \textbf{\#2 in India \& \#29 globally} on Committers.top with \textbf{1,350+ GitHub followers}.
+  \item Deployed an automated \textbf{Honeypot Sandbox} anti-spam router and optimized GitHub Actions REST/GraphQL CI/CD workflows with caching, cutting per-PR validation runtime from \textbf{3 minutes to under 25 seconds}.
+\end{itemize}
+
+\vspace{2.5pt}
+\entryhead{Lead Quantitative ML Researcher -- Urban Air Quality \& Geospatial Analytics}{Aug 2025 -- Present}{Department of CSE, Adamas University}{Kolkata, India}
+\begin{itemize}
+  \item Audited multi-year 15-minute sensor time series (\textbf{721,193 rows $\times$ 25 features}, 13 stations) fused with Google Earth Engine rasters (Landsat 8/9, MODIS, Sentinel-5P) in deterministic (\texttt{SEED=42}) Python pipelines (RF, XGBoost, SVR, LSTM, NMF, TDA).
+  \item Authored \textbf{five sole-authored international journal manuscripts} (\textbf{two under external peer review}, \textbf{two with handling editors}, \textbf{one submitted}), with \textbf{four live Research Square preprints} indexed on Crossref/ORCID.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+%	SELECTED TECHNICAL PROJECTS
+%----------------------------------------------------------------------------------------
+\section{Selected Technical Projects}
+
+\noindent\textbf{AICTE-VAANI EEE Workshop Portal (Adamas University)} \ \textbar\ \ \textit{\small Next.js, TypeScript, Tailwind} \hfill \href{https://aicte-eee.vercel.app/}{\small Live} \ \textbar\ \ \href{https://github.com/SAPTARSHI-coder/AICTE-Website}{\small GitHub}
+\begin{itemize}
+  \item Built and deployed the official bilingual (English/Bengali) production site (\href{https://aicte-eee.vercel.app/}{aicte-eee.vercel.app}) for Adamas University's AICTE-VAANI Semiconductor IC Design Workshop (05--06 Nov 2026; App ID 2218582108), featuring live ATAL-compromise alerts and backup registration workflows.
+\end{itemize}
+
+\vspace{2pt}
+\noindent\textbf{LASA Drug Error Prevention System} \ \textbar\ \ \textit{\small Python, NLP, Speech Recognition, Flask} \hfill \href{https://ai-based-detection-of-confusable-drug.onrender.com/}{\small Live Demo} \ \textbar\ \ \href{https://github.com/SAPTARSHI-coder/lasa-drug-error-detection}{\small GitHub}
+\begin{itemize}
+  \item Clinical decision support system detecting Look-Alike Sound-Alike (LASA) confusable drug names via phonetic algorithms, NLP pipelines, and speech recognition, achieving \textbf{0.9628 AUC-ROC}.
+\end{itemize}
+
+\vspace{2pt}
+\noindent\textbf{CivicIssue Dashboard \& SkyGlass Weather Engine} \ \textbar\ \ \textit{\small Node.js, Express, Supabase, Leaflet, REST} \hfill \href{https://civicissue-dashboard.onrender.com}{\small CivicIssue} \ \textbar\ \ \href{https://weather-app-by-saptarshi-sadhu.vercel.app/}{\small SkyGlass}
+\begin{itemize}
+  \item Shipped a full-stack MVC civic complaint tracker (RBAC, bcrypt/session auth, Leaflet maps) and multi-source weather/AQI proxy engine with caching and rate-limit fallback.
+\end{itemize}
+
+\vspace{2pt}
+\noindent\textbf{DAA Master Collection \& Core CS Curricula} \ \textbar\ \ \textit{\small C++17, Java, Algorithms} \hfill \href{https://github.com/SAPTARSHI-coder/DAA-Master-Collection}{\small DAA} \ \textbar\ \ \href{https://github.com/SAPTARSHI-coder/CPP-FULL-COURSE}{\small C++17} \ \textbar\ \ \href{https://github.com/SAPTARSHI-coder/JAVA-FULL-COURSE}{\small Java}
+\begin{itemize}
+  \item Authored open-source CS reference repositories spanning \textbf{83 C++ algorithm implementations} with complexity analyses alongside structured C++17 (59 topics) and Core Java (112 topics) curricula.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+%	TECHNICAL SKILLS
+%----------------------------------------------------------------------------------------
+\section{Technical Skills}
+\textbf{Languages:} Python, C, C++, Java, JavaScript, TypeScript, Dart, SQL, LaTeX\\
+\textbf{AI / ML \& Data:} PyTorch, Scikit-Learn, XGBoost, Pandas, NumPy, SciPy, Statsmodels, Time Series, NMF, SHAP, TDA, Local LLMs (Ollama), Knowledge Graphs, Google Earth Engine, QGIS\\
+\textbf{Web, Cloud \& Systems:} Next.js, React, Node.js, Express, FastAPI, Flutter, PostgreSQL (PostGIS), MongoDB, Redis, Supabase, Docker, Git, GitHub Actions, CI/CD, Linux, Vercel, Render
+
+%----------------------------------------------------------------------------------------
+%	HONORS, LEADERSHIP & CERTIFICATIONS
+%----------------------------------------------------------------------------------------
+\section{Honors, Leadership \& Certifications}
+\begin{itemize}
+  \item \textbf{Honors:} \textbf{Odoo 24-Hour Hackathon Top 5 Finalist} (Aug 2026); \textbf{ACM India Summer School on Edge AI \& Robotics}, IISc Bengaluru (Jul 2026); \textbf{Google Student Ambassador} (2026, GID 3732, all milestones); \textbf{AWS College Showcase} Top 7; \textbf{4th Place}, Coding Premier League; \textbf{HackerRank} 4$\star$ C, 3$\star$ C++/Problem Solving.
+  \item \textbf{Leadership:} \textbf{NASSCOM Certification Team Head} (verified 2,147/3,300 records across CSE cohorts, Dean-endorsed); \textbf{ACM Publicity Chair} (+30\% attendance); \textbf{IETE Secretary \& Coordinator}; \textbf{Class Representative}; \textbf{Team Lead}, SIH 2024--2026 \& HCL GUVI Buildathon (FastAPI/Wav2Vec2 voice API, 4+ days live uptime).
+  \item \textbf{Certifications:} \textbf{Oracle Certified Foundations Associate} (Agentic AI; Oracle AI Database); \textbf{NPTEL Java} (IIT Kharagpur, 88\% Elite + Silver); \textbf{AWS Academy Graduate} (Cloud Architecting, GenAI, Cloud Foundations); \textbf{NASSCOM FutureSkills Prime Gold} (MeitY); \textbf{Urban Vision 2025} (MoE/IISc).
+\end{itemize}
+
+\end{document}

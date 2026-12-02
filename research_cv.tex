@@ -17,12 +17,12 @@
 \usepackage{amsmath}
 \usepackage{fontawesome5}
 \usepackage{academicons}
-\usepackage{simpleicons}
+\IfFileExists{simpleicons.sty}{\usepackage{simpleicons}}{\newcommand{\simpleicon}[1]{\textbf{\textsf{X}}}}
 \usepackage{enumitem}
 \usepackage{tabularx}
 \usepackage{microtype}
 \usepackage{needspace}
-\usepackage[pdftex,
+\usepackage[
     colorlinks=true,
     urlcolor=cvblue,
     linkcolor=cvblue,
@@ -120,15 +120,15 @@
 \hfill
 \begin{minipage}[t]{0.43\textwidth}
     \raggedleft\small\color{cvgray}
-    \textit{Department of CSE, Adamas University} \\
-    \textit{Home -- Kolkata, West Bengal, India 700036} \\[2pt]
+    \textit{Research Intern, DESE, IISc Bengaluru} \\
+    \textit{Dept. of CSE, Adamas University, Kolkata} \\[2pt]
     \faPhone*~\href{tel:+919432772854}{+91-9432772854} \\
     \faEnvelope~\href{mailto:saptarshisadhuofficial@gmail.com}{saptarshisadhuofficial@gmail.com} \\
     \faGlobe~\href{https://saptarshisadhu.co.in}{My Portfolio -- saptarshisadhu.co.in} \\[2pt]
     \faGithub~\href{https://github.com/SAPTARSHI-coder}{GitHub} \ \
     \faLinkedin~\href{https://linkedin.com/in/saptarshi-sadhu}{LinkedIn} \ \
     \simpleicon{x}~\href{https://x.com/saptarshi_sadhu}{X} \\[2pt]
-    \aiOrcid~\href{https://orcid.org/0009-0009-7505-1973}{ORCID} \ \
+    {\aiOrcid}~\href{https://orcid.org/0009-0009-7505-1973}{ORCID} \ \
     \faGraduationCap~\href{https://scholar.google.com/citations?hl=en&user=CnV674wAAAAJ}{Google Scholar}
 \end{minipage}%
 \hfill
@@ -144,16 +144,16 @@
 %	PROFESSIONAL SUMMARY
 %----------------------------------------------------------------------------------------
 \cvsection{Professional Summary}
-\cvitem{Overview}{\textbf{Computer Science undergraduate specializing in Artificial Intelligence \& Machine Learning} at Adamas University, with research interests spanning healthcare AI, Edge AI, brain research \& neurotech, intelligent systems, and environmental data science. Experienced in developing machine learning pipelines for large-scale real-world datasets, building scalable software systems, and leading large-scale open-source engineering initiatives. Passionate about advancing reliable, scalable, and impactful intelligent systems for healthcare and environmental applications through the integration of research and software engineering.}
+\cvitem{Overview}{\textbf{Computer Science undergraduate specializing in Artificial Intelligence \& Machine Learning} at Adamas University and currently a \textbf{Research Intern at the Department of Electronic Systems Engineering (DESE), Indian Institute of Science (IISc) Bengaluru}. Research spans Edge AI, ontology- and knowledge-graph-driven semantic systems, environmental data science, healthcare AI, and distributed systems. Experienced in developing reproducible machine learning pipelines across large-scale multi-station sensor datasets (five sole-authored journal submissions), shipping production institutional web platforms, and leading large-scale open-source engineering initiatives.}
 
 %----------------------------------------------------------------------------------------
 %	RESEARCH INTERESTS
 %----------------------------------------------------------------------------------------
 \cvsection{Research Interests}
-\cvitem{Healthcare \& Bio-AI}{AI for Asthma \& Respiratory Health, Brain Research, Neurotech \& Depression Mitigation}
-\cvitem{Machine Learning}{Artificial Intelligence, Machine Learning, Edge AI \& TinyML, Explainable AI (XAI)}
-\cvitem{Systems}{Distributed Systems, Cyber-Physical Systems, Intelligent Systems}
-\cvitem{Data Science}{Environmental Data Science, Time Series Analysis \& Forecasting, Geospatial AI}
+\cvitem{Healthcare \& Bio-AI}{AI for Respiratory Health \& Clinical Decision Support, Brain-Inspired AI, Neurotech}
+\cvitem{Machine Learning}{Edge AI \& TinyML, Knowledge Graphs \& Ontologies, Explainable AI (XAI), Local LLMs}
+\cvitem{Systems}{Distributed Systems, Semantic Communication, Cyber-Physical \& Intelligent Systems}
+\cvitem{Data Science}{Environmental Data Science, Air Quality Analytics, Time Series \& Geospatial AI}
 
 %----------------------------------------------------------------------------------------
 %	EDUCATION
@@ -161,8 +161,8 @@
 \cvsection{Education}
 
 \cventry{2024--2028}{Bachelor of Technology in Computer Science \& Engineering}{Specialization: Artificial Intelligence \& Machine Learning}{Adamas University}{Kolkata, India}{%
-\textbf{CGPA:} \textbf{9.30 / 10.00} \\
-\textbf{Relevant Coursework:} Machine Learning, Artificial Intelligence, Data Structures \& Algorithms, Operating Systems, Database Management Systems, Computer Networks, Probability \& Statistics, Linear Algebra.
+\textbf{CGPA:} \textbf{9.24 / 10.00} \textit{(4 semesters completed; Sem 2 Rank \#4/644)} \\
+\textbf{Relevant Coursework:} Machine Learning, Artificial Intelligence, Data Structures \& Algorithms, Operating Systems, Database Management Systems, Computer Networks, Discrete Mathematics, Probability \& Statistics, Linear Algebra.
 }
 
 \cventry{2019--2021}{Higher Secondary Education (Class XII)}{B.T. Road Govt. Spon. H.S. School}{Kolkata}{India}{%
@@ -178,12 +178,19 @@
 %----------------------------------------------------------------------------------------
 \cvsection{Research Experience}
 
-\cventry{Aug 2025 -- Nov 2025}{Lead ML Researcher}{Urban Air Quality Analytics}{Adamas University}{Kolkata, India}{%
+\cventry{Oct 2026 -- Pres.}{Research Intern}{Department of Electronic Systems Engineering (DESE) -- ZEN Lab}{Indian Institute of Science (IISc)}{Bengaluru, India}{%
 \begin{itemize}
-    \item \textbf{Dataset \& Preprocessing}: Curated continuous ambient air quality monitoring (CAAQMS) datasets across 13 stations; engineered pipeline with timestamp alignment, missing value imputation, and Hampel / IQR outlier filtering.
-    \item \textbf{ML Benchmarking}: Evaluated Linear Regression, Decision Trees, SVR, XGBoost, and LSTMs; achieved optimal non-linear predictive mapping with Random Forest modeling VOC, $\mathrm{NO}_x$, and $\mathrm{O}_3$ concentrations.
-    \item \textbf{Atmospheric Dynamics}: Analyzed diurnal trends, seasonal heatmaps, and ozone-titration photochemical dynamics under meteorological parameters.
-    \item \textbf{Publication}: Co-authored research manuscripts under preparation for journal submission.
+    \item \textbf{Edge-AI Traffic Semantics}: Designing deterministic, ontology- and knowledge-graph-driven Edge-AI pipelines over urban mobility camera streams (UVH-26) for event-driven semantic reasoning and upstream gatekeeping.
+    \item \textbf{Knowledge Graph Pipeline}: Built a multi-format document-to-ontology-to-graph pipeline benchmarked with local LLMs (Qwen, Gemma via Ollama) on dual RTX 2080 Ti lab GPUs and studied clinical ontologies (ICD-11, SNOMED CT, LOINC, PrimeKG).
+    \item \textbf{Edge IoT Workflows}: Developing low-bandwidth semantic communication and air-pollution/mobility sensing workflows for resource-constrained compute environments.
+\end{itemize}
+}
+
+\cventry{Aug 2025 -- Pres.}{Lead Quantitative ML Researcher}{Urban Air Quality \& Geospatial Health Analytics}{Adamas University}{Kolkata, India}{%
+\begin{itemize}
+    \item \textbf{Multi-Station \& Satellite Data}: Audited 15-minute CAAQMS time series (721,193 rows $\times$ 25 variables; 13 Kolkata--Howrah stations) coupled with Google Earth Engine rasters (Landsat 8/9, MODIS, Sentinel-5P, 2020--2025).
+    \item \textbf{Reproducible Modeling (\texttt{SEED=42})}: Built deterministic Python pipelines for RF/XGBoost/SVR/LSTM de-weathering, parametric tail fitting, 10-gas NMF, spatial CV, WHO/IRIS/CalEPA risk, and Vietoris--Rips persistent homology.
+    \item \textbf{Scholarly Output}: Produced five sole-authored international journal manuscripts (two currently under external peer review, two with handling editors, one submitted; four live Research Square preprints).
 \end{itemize}
 }
 
@@ -192,20 +199,24 @@
 %----------------------------------------------------------------------------------------
 \cvsection{Publications \& Manuscripts}
 
-\cvitem{Manuscript in Preparation (2026)}{%
-Argha Kamal Guha, \textbf{Saptarshi Sadhu}, Chirag Deb. \textit{"Ozone Photochemical Regimes and Particulate Transport in Kolkata and Howrah."} Manuscript in preparation, 2026.
+\cvitem{Peer Review (2026)}{%
+\textbf{S. Sadhu}. \textit{"Continuous Observational Climatology and Trans-Hooghly Directional Transport across the Kolkata--Howrah Conurbation: A Multi-Station Ground Investigation across 13 CAAQMS Stations."} Under external peer review at an international peer-reviewed journal.
 }
 
-\cvitem{Manuscript in Preparation (2026)}{%
-Argha Kamal Guha, \textbf{Saptarshi Sadhu}, Susmit Bagchi, Chirag Deb. \textit{"A Statistical Distribution, Spatial Autocorrelation, and Recurrent Neural Network Framework for High-Resolution Air Quality Forecasting in the Kolkata--Howrah Metropolitan Airshed, India."} Manuscript in preparation, 2026.
+\cvitem{Peer Review (2026)}{%
+\textbf{S. Sadhu}. \textit{"Meteorological Normalization, Regulatory Sampling Bias, and Multi-Tracer Source Decoupling of Ambient BTEX Carcinogenic Risk and Ozone Reactivity Across a Tropical Urban--Industrial Network."} Under external peer review at an international peer-reviewed journal (revised manuscript; v1 preprint: \href{https://doi.org/10.21203/rs.3.rs-11793630/v1}{10.21203/rs.3.rs-11793630/v1}).
 }
 
-\cvitem{Manuscript in Preparation (2026)}{%
-Argha Kamal Guha, Enubothula Bala Mani, Piyush Raj, Navnit Kumar, \textbf{Saptarshi Sadhu}, Snehamanju Basu. \textit{"Assessment of Particulate and Gaseous Pollution and its Statistical Distribution: A Case Study of Urban Area of Barrackpore Municipality."} Manuscript in preparation, 2026.
+\cvitem{With Editor (2026)}{%
+\textbf{S. Sadhu}. \textit{"Parametric Distribution Fitting of Photochemical Oxidants, $\mathrm{NO}_x$ Titration Regimes, and Leakage-Free Machine Learning Generalization in a Tropical Urban--Industrial Airshed."} Submitted to an international peer-reviewed journal (with handling editor). Preprint: \href{https://doi.org/10.21203/rs.3.rs-11793475/v1}{10.21203/rs.3.rs-11793475/v1}.
 }
 
-\cvitem{Manuscript in Preparation (2026)}{%
-Co-authors, \textbf{Saptarshi Sadhu} (4th Author). \textit{"Enhancing Micro Electrochemical Spark Machining of Exotic Non-Ferrous Materials through On-Process Electrolyte Sonication."} Manuscript in preparation, 2026.
+\cvitem{With Editor (2026)}{%
+\textbf{S. Sadhu}. \textit{"Quantifying Spatial Cross-Validation Inflation in Satellite--Ground Air Quality Coupling: Mesoscale NDVI/LST Regimes and Land Use Regression Across an Urban Megacity."} Submitted to an international peer-reviewed journal (with handling editor). Preprint: \href{https://doi.org/10.21203/rs.3.rs-11793536/v1}{10.21203/rs.3.rs-11793536/v1}.
+}
+
+\cvitem{Submitted (2026)}{%
+\textbf{S. Sadhu}. \textit{"Geodesic Proximity Graphs, Simplicial Persistent Homology, and Spatial Interpolation Auditing of an Urban Air Quality Monitoring Network in a Bifurcated Riverine Airshed."} Submitted to an international peer-reviewed journal (revised manuscript; v1 preprint: \href{https://doi.org/10.21203/rs.3.rs-11793674/v1}{10.21203/rs.3.rs-11793674/v1}).
 }
 
 %----------------------------------------------------------------------------------------
@@ -215,10 +226,9 @@ Co-authors, \textbf{Saptarshi Sadhu} (4th Author). \textit{"Enhancing Micro Elec
 
 \cventry{Mar 2026 -- Pres.}{Lead Maintainer \& Systems Architect}{EaseMotion CSS Framework}{\href{https://github.com/SAPTARSHI-coder/EaseMotion-css}{GitHub Repository}}{}{%
 \begin{itemize}
-    \item \textbf{Global \& National Contributor Rank}: Ranked \textbf{\#3 top private committer in India} (\href{https://committers.top/india_private}{Committers.top Private}) and \textbf{\#2 active in commits} (\href{https://committers.top/india_public}{Committers.top Public}).
-    \item \textbf{Large-Scale Project Maintenance}: Orchestrated codebase evolution under GirlScript Summer of Code (GSSoC) 2026, scaling framework to \textbf{21,587 merged pull requests, 54,166 commits, and 642 contributors} in 50 days (avg 496 PRs/day).
-    \item \textbf{Automated Anti-Spam Architecture}: Deployed a \textbf{Honeypot Sandbox Relocation System} to automatically route, isolate, and audit point-farming spam folders.
-    \item \textbf{CI/CD Optimization}: Engineered GitHub Actions pipelines with caching and REST/GraphQL API optimizations, cutting validation runtime from \textbf{3 minutes to under 25 seconds} per PR.
+    \item \textbf{Global \& National Rank}: Ranked \textbf{\#2 in India and \#29 globally} on \href{https://committers.top/india_public}{Committers.top} (\textbf{1,350+ GitHub followers}).
+    \item \textbf{Large-Scale Maintenance}: Scaled repository under GSSoC 2026 to \textbf{43,900+ merged PRs, 103,000+ commits, and 980+ contributors (1,028 unique git authors)}.
+    \item \textbf{Anti-Spam \& CI/CD}: Built an automated \textbf{Honeypot Sandbox Relocation System} and optimized GitHub Actions REST/GraphQL pipelines, cutting PR validation runtime from \textbf{3 minutes to under 25 seconds}.
 \end{itemize}
 }
 
@@ -227,20 +237,24 @@ Co-authors, \textbf{Saptarshi Sadhu} (4th Author). \textit{"Enhancing Micro Elec
 %----------------------------------------------------------------------------------------
 \cvsection{Technical Projects}
 
-\cventry{Full-Stack}{CivicIssue Dashboard}{\href{https://github.com/SAPTARSHI-coder/civicissue-dashboard}{GitHub Repository}}{MVC Architecture}{}{%
-Developed a full-stack MVC application integrating bcrypt password hashing, session management, input validation, and protected routing for city-level civic complaint reporting.
+\cventry{Next.js / TS}{AICTE-VAANI EEE Workshop Portal -- Adamas University}{\href{https://aicte-eee.vercel.app/}{Live Portal (aicte-eee.vercel.app)} \ \textperiodcentered\ \ \href{https://github.com/SAPTARSHI-coder/AICTE-Website}{Combined Repo}}{Institutional Production Web App}{}{%
+Built and deployed the official bilingual (English/Bengali) Next.js/TypeScript portal for Adamas University's AICTE-VAANI Semiconductor IC Design Workshop (05--06 Nov 2026; App ID 2218582108), with live ATAL-outage notices and backup registration management.
 }
 
-\cventry{JavaScript}{Multi-Source Weather Forecast App}{\href{https://github.com/SAPTARSHI-coder/Weather-App}{GitHub Repository}}{REST API \& Async JS}{}{%
-Built an asynchronous weather forecasting tool featuring a backend proxy server to prevent API rate-limiting, custom caching layers, and automated fallback endpoints.
+\cventry{Healthcare AI}{LASA Drug Error Prevention System}{\href{https://github.com/SAPTARSHI-coder/lasa-drug-error-detection}{GitHub Repository} \ \textperiodcentered\ \ \href{https://ai-based-detection-of-confusable-drug.onrender.com/}{Live Demo}}{Python, NLP, Speech Recognition}{}{%
+Clinical decision support tool detecting Look-Alike Sound-Alike (LASA) confusable drug names using phonetic similarity, NLP pipelines, and speech recognition (\textbf{AUC-ROC 0.9628}).
 }
 
-\cventry{AI Platform}{Techtonics -- AI Assisted Coding Platform}{\href{https://github.com/SAPTARSHI-coder/Techtonics}{GitHub Repository}}{AI API Integration}{}{%
-Developed an interactive learning platform connecting real-time AI tutor APIs to guide beginners with step-by-step logic breakdown and syntax diagnostics.
+\cventry{Full-Stack}{CivicIssue Dashboard}{\href{https://github.com/SAPTARSHI-coder/civicissue-dashboard}{GitHub Repository} \ \textperiodcentered\ \ \href{https://civicissue-dashboard.onrender.com}{Live Demo}}{Node.js, Express, Supabase, Leaflet}{}{%
+Full-stack MVC civic complaint platform with role-based access, bcrypt/session authentication, Leaflet geospatial mapping, and real-time analytics.
 }
 
-\cventry{Web App}{Personal Portfolio Website}{\href{https://github.com/SAPTARSHI-coder/Portfolio}{GitHub Repository}}{Responsive Web}{}{%
-Designed and developed a personal portfolio showcasing projects and technical skills with responsive design across devices, integrated project links, and optimized SEO.
+\cventry{JavaScript}{SkyGlass -- Multi-Source Weather Intelligence}{\href{https://github.com/SAPTARSHI-coder/Weather-App}{GitHub Repository} \ \textperiodcentered\ \ \href{https://weather-app-by-saptarshi-sadhu.vercel.app/}{Live Demo}}{REST APIs, Express Proxy, Async JS}{}{%
+Real-time weather and AQI dashboard fusing WeatherAPI, Open-Meteo fallback, and RainViewer radar via an Express proxy with caching and rate-limit protection.
+}
+
+\cventry{C++ / Systems}{DAA Master Collection \& Core CS Curricula}{\href{https://github.com/SAPTARSHI-coder/DAA-Master-Collection}{DAA (83 Algos)} \ \textperiodcentered\ \ \href{https://github.com/SAPTARSHI-coder/CPP-FULL-COURSE}{C++17 (59 Topics)} \ \textperiodcentered\ \ \href{https://github.com/SAPTARSHI-coder/JAVA-FULL-COURSE}{Java (112 Topics)}}{Algorithms \& Systems Foundations}{}{%
+Open-source reference suite of 83 C++ algorithm implementations with complexity analysis alongside structured C++17 and Core Java curricula.
 }
 
 %----------------------------------------------------------------------------------------
@@ -248,48 +262,53 @@ Designed and developed a personal portfolio showcasing projects and technical sk
 %----------------------------------------------------------------------------------------
 \cvsection{Technical Skills}
 
-\cvitem{Programming}{Python, C, C++, Java, JavaScript, SQL, LaTeX}
-\cvitem{Machine Learning}{Scikit-Learn, Pandas, NumPy, Matplotlib, Seaborn, Feature Engineering, Model Evaluation, Regression, Classification, Time Series, Explainability (SHAP)}
-\cvitem{Web}{React.js, Node.js, Express.js, HTML5, CSS3, Tailwind CSS, Bootstrap, EJS, REST APIs}
-\cvitem{Databases \& DevOps}{MongoDB, MySQL, Supabase, Git, GitHub Actions, CI/CD Automation, Linux}
-\cvitem{GIS}{Google Earth Engine, QGIS, Raster Analysis, NDVI, LST, Satellite Analytics}
+\cvitem{Programming}{Python, C, C++, Java, JavaScript, TypeScript, Dart, SQL, LaTeX}
+\cvitem{Machine Learning}{PyTorch, Scikit-Learn, XGBoost, Pandas, NumPy, SciPy, Statsmodels, Time Series, NMF, Topological Data Analysis, SHAP, Local LLMs (Ollama), Knowledge Graphs}
+\cvitem{Web}{Next.js, React.js, Node.js, Express.js, FastAPI, Flutter, HTML5, CSS3, Tailwind CSS, Bootstrap, EJS, REST APIs}
+\cvitem{Databases \& DevOps}{PostgreSQL (PostGIS), MongoDB, MySQL, Redis, Supabase, Git, GitHub Actions, Docker, CI/CD Automation, Linux, Vercel, Render}
+\cvitem{GIS}{Google Earth Engine, QGIS, Raster Analysis, Landsat 8/9, MODIS, Sentinel-5P, NDVI, NDBI, LST, Satellite Analytics}
 
 %----------------------------------------------------------------------------------------
 %	AWARDS & ACHIEVEMENTS
 %----------------------------------------------------------------------------------------
 \cvsection{Awards \& Achievements}
 
-\cvitem{July 2026}{\textbf{ACM Summer School at IISC Bangalore}:Selected to attend the summer school at IISC Bangalore}
-\cvitem{May 2026}{\textbf{Google Student Ambassador (2026)}: Selected campus representative to lead technical programs and AI workshops.}
-\cvitem{April 2026}{\textbf{4th Place Coding Premier League}: Algorithmic problem-solving finishes.}
+\cvitem{Aug 2026}{\textbf{Odoo 24-Hour Hackathon}: Top 5 finalist team in the national 24-hour software engineering hackathon.}
+\cvitem{July 2026}{\textbf{ACM India Summer School at IISc Bengaluru}: Selected national participant on Edge AI and Robotics.}
+\cvitem{May 2026}{\textbf{Google Student Ambassador (2026, GID 3732)}: Completed all milestones through final tier and led AI workshops.}
+\cvitem{April 2026}{\textbf{4th Place, Coding Premier League}: Algorithmic problem-solving competition finish.}
 \cvitem{February 2026}{\textbf{AWS College Showcase}: Selected among top 7 university teams for cloud innovation.}
-\cvitem{June - July 2025}{\textbf{LetsUpgrade}: Campus Ambassador}
-\cvitem{Mar 2025}{\textbf{Clash of Coders 2.0 Finalist }: Algorithmic problem-solving finishes and Software making brainstorming competition.}
-\cvitem{HackerRank}{\textbf{4-Star Rating in C} and \textbf{3-Star Rating in C++ / Problem Solving} on HackerRank platform.}
+\cvitem{Jun -- Jul 2025}{\textbf{LetsUpgrade Campus Ambassador (Gold Tier)}: Recognized Gold Ambassador (144 student signups).}
+\cvitem{Mar 2025}{\textbf{Clash of Coders 2.0 Finalist}: Algorithmic problem-solving and software design finalist.}
+\cvitem{HackerRank}{\textbf{4-Star Rating in C} and \textbf{3-Star Rating in C++ / Problem Solving} on HackerRank.}
 
 %----------------------------------------------------------------------------------------
 %	LEADERSHIP & SERVICE
 %----------------------------------------------------------------------------------------
 \cvsection{Leadership \& Service}
 
-\cventry{Apr 2026 -- Pres.}{Publicity Chair}{ACM Student Chapter, Adamas University}{Kolkata}{India}{%
-Architected promotional campaigns driving 30\% growth in chapter attendance, managed social media channels, and coordinated technical guest lectures.
+\cventry{Aug -- Sep 2026}{NASSCOM Certification Team Head}{Department of CSE, Adamas University}{Kolkata}{India}{%
+Coordinated university-wide NASSCOM certification tracking across B.Tech, M.Tech, BCA, and MCA cohorts (2,147/3,300 verified records; Dean-endorsed).
 }
 
-\cventry{Mar 2026 -- Pres.}{Student Coordinator}{IETE Student Chapter, Adamas University}{Kolkata}{India}{%
-Spearheaded student events, maintained membership databases, and served as primary student-faculty liaison.
+\cventry{Apr 2026 -- Pres.}{Publicity Chair}{ACM Student Chapter, Adamas University}{Kolkata}{India}{%
+Architected promotional campaigns driving 30\% growth in chapter attendance and coordinated technical guest lectures.
+}
+
+\cventry{Mar 2026 -- Pres.}{Secretary \& Student Coordinator}{IETE Student Chapter, Adamas University}{Kolkata}{India}{%
+Spearheaded student technical events, maintained membership records, and served as primary student--faculty liaison.
 }
 
 \cventry{Oct 2025 -- Pres.}{Class Representative (CR)}{Department of CSE, Adamas University}{Kolkata}{India}{%
 Advocated academic resources and resolved concerns for 60+ computer science undergraduates.
 }
 
-\cventry{Feb 2026}{Team Leader}{AI Impact Summit Buildathon (HCL GUVI)}{Kolkata}{India}{%
-Led development of a multilingual AI vs. human text detection system across 5 languages, maintaining 6+ days continuous uptime via ngrok.
+\cventry{Feb 2026}{Team Leader}{India AI Impact Summit Buildathon (HCL GUVI)}{Kolkata}{India}{%
+Led development of a FastAPI and Wav2Vec2 AI-generated voice detection API, maintaining 4+ days continuous live uptime via ngrok.
 }
 
-\cventry{Sep 2024 \& Sep 2025}{Team Leader}{Smart India Hackathon (SIH) 2024 \& 2025}{Adamas University}{Kolkata}{India}{%
-Directed project timelines, brainstorming sessions, and solution design across two SIH editions.
+\cventry{Sep 2024 -- Sep 2026}{Team Leader}{Smart India Hackathon (SIH) 2024, 2025 \& 2026}{Adamas University, Kolkata}{India}{%
+Directed architecture, prototyping, and team coordination across three consecutive Smart India Hackathon editions.
 }
 
 %----------------------------------------------------------------------------------------
@@ -297,19 +316,23 @@ Directed project timelines, brainstorming sessions, and solution design across t
 %----------------------------------------------------------------------------------------
 \cvsection{Academic Exposure}
 
-\cvitem{Quantum Lab, 16th April 2026}{\textbf{TCG CREST Quantum Lab Visit (CQuERE)}: Academic visit exploring quantum computing algorithms and experimental research.}
-\cvitem{Data Centre, 16th October 2025}{\textbf{CTRLS Enterprise Data Centre Visit}: Industrial visit gaining direct exposure to enterprise server infrastructure and cloud architecture.}
+\cvitem{16 Apr 2026}{\textbf{TCG CREST Quantum Lab Visit (CQuERE)}: Academic research visit exploring quantum computing algorithms.}
+\cvitem{Jan 2026}{\textbf{ICDMAI 2026 Student Coordinator}: Supported academic coordination for the International Conference on Data Management, Analytics \& Innovation.}
+\cvitem{16 Oct 2025}{\textbf{CtrlS Enterprise Data Centre Visit (Kolkata DC1)}: Industrial visit to Tier-4 enterprise cloud infrastructure.}
 
 %----------------------------------------------------------------------------------------
 %	CERTIFICATIONS
 %----------------------------------------------------------------------------------------
 \cvsection{Certifications}
 
-\cvitem{2026}{\textbf{AI Impact Summit Buildathon Certificate} --- HCL GUVI}
-\cvitem{2025}{\textbf{Urban Vision Hackathon 2025 Certificate of Achievement} --- Ministry of Education, Govt. of India, Organised by IISC Bangalore}
-\cvitem{2025}{\textbf{Full Stack Web Development Training} --- DevTown}
-\cvitem{2025}{\textbf{Data Structures \& Algorithms using C++} --- DevTown}
-\cvitem{2025}{\textbf{Competitive Programming Course} --- DevTown}
+\cvitem{Nov 2026}{\textbf{Oracle Certified Foundations Associate -- Oracle AI Database} --- Oracle University (\href{https://catalog-education.oracle.com/ords/certview/sharebadge?id=ea2bf73bfd867dc634e8963fff37ce028f6c5a7ffc0a5d601f0dfa317ebf766a}{Verify})}
+\cvitem{Sep 2026}{\textbf{AWS Academy Graduate (Cloud Architecting, Generative AI Foundations, Cloud Foundations)} --- AWS Academy}
+\cvitem{Aug 2026}{\textbf{Oracle Certified Foundations Associate -- Agentic AI} --- Oracle University (\href{https://catalog-education.oracle.com/ords/certview/sharebadge?id=da17beb086a10f4503d4d3ec03a53a8110cb1753d854a0e08b9042aa36c29355}{Verify})}
+\cvitem{Aug 2026}{\textbf{NASSCOM FutureSkills Prime -- Gen AI Tools Course (Gold Category)} --- MeitY \& NASSCOM IT-ITeS SSC}
+\cvitem{Apr 2026}{\textbf{Programming in Java -- NPTEL Elite + Silver (88\%)} --- NPTEL, IIT Kharagpur (\href{https://nptel.ac.in/noc/E_Certificate/NPTEL26CS36S75870143204865333}{Verify})}
+\cvitem{Feb 2026}{\textbf{India AI Impact Summit Buildathon Certificate} --- HCL GUVI \& India AI Mission}
+\cvitem{2025}{\textbf{Urban Vision Hackathon 2025 Certificate of Achievement} --- Ministry of Education, Govt. of India \& IISc Bengaluru}
+\cvitem{2025}{\textbf{Full Stack Web Development, DSA using C++ \& Competitive Programming} --- DevTown}
 
 %----------------------------------------------------------------------------------------
 %	LANGUAGES
