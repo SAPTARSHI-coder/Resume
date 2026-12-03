@@ -49,7 +49,7 @@ Resume/
 
 ### 🧪 Research Experience & Submitted Manuscripts (2026)
 - **Research Intern**, Dept. of Electronic Systems Engineering (DESE — ZEN Lab), **IISc Bengaluru** *(Oct 2026 – Present)*
-- **Five sole-authored international journal manuscripts** (**two under external peer review**, **two with handling editors**, **one submitted**; target venues withheld during peer review), including **four live Research Square preprints** with Crossref/ORCID DOIs.
+- **Five sole-authored international journal manuscripts** (**three under external peer review**, **two with handling editors**; target venues withheld during peer review), including **four live Research Square preprints** with Crossref/ORCID DOIs.
 
 ### 🌟 Open Source Leadership
 - **Lead Maintainer** of [EaseMotion CSS Framework](https://github.com/SAPTARSHI-coder/EaseMotion-css) under GirlScript Summer of Code (GSSoC '26).
