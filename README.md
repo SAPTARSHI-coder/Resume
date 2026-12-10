@@ -2,7 +2,7 @@
 
 [![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=LaTeX&logoColor=white)](research_cv.tex)
 [![PDF Status](https://img.shields.io/badge/Status-Compiled-success)](research_cv.pdf)
-[![CGPA](https://img.shields.io/badge/CGPA-9.24%20%2F%2010.00-blue)](https://saptarshisadhu.co.in)
+[![CGPA](https://img.shields.io/badge/CGPA-9.24%20%2F%2010.00-blue)](https://saptarshisadhu.in)
 [![Committers.top Rank](https://img.shields.io/badge/India%20Rank-%232%20%7C%20Global%20%2329-orange)](https://committers.top/india_public)
 
 A modern, high-impact, research-oriented **Curriculum Vitae** built from scratch using standard LaTeX packages. Engineered for applications to top-tier research institutions (*IISc, IITs, ETH Zurich, EPFL, CMU, MIT*) and PhD/Graduate admissions committees.
@@ -15,9 +15,10 @@ A modern, high-impact, research-oriented **Curriculum Vitae** built from scratch
 *Research Intern — DESE / ZEN Lab, Indian Institute of Science (IISc) Bengaluru*  
 *B.Tech Computer Science & Engineering (AI & ML), Adamas University, Kolkata, India*  
 - 📧 **Email**: [saptarshisadhuofficial@gmail.com](mailto:saptarshisadhuofficial@gmail.com)
-- 🌐 **Portfolio**: [saptarshisadhu.co.in](https://saptarshisadhu.co.in)
+- 🌐 **Portfolio**: [saptarshisadhu.in](https://saptarshisadhu.in)
 - 🐙 **GitHub**: [SAPTARSHI-coder](https://github.com/SAPTARSHI-coder)
 - 💼 **LinkedIn**: [in/saptarshi-sadhu](https://linkedin.com/in/saptarshi-sadhu)
+- 🏅 **Credly Badges**: [saptarshi-sadhu-coder](https://www.credly.com/users/saptarshi-sadhu-coder)
 - 🆔 **ORCID**: [0009-0009-7505-1973](https://orcid.org/0009-0009-7505-1973)
 - 🎓 **Google Scholar**: [Saptarshi Sadhu](https://scholar.google.com/citations?hl=en&user=CnV674wAAAAJ)
 

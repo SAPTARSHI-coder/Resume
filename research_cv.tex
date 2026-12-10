@@ -55,7 +55,7 @@
 
 % Custom Section Header Command with Orphan Prevention (\needspace + \nopagebreak)
 \newcommand{\cvsection}[1]{%
-  \par\vspace{10pt}%
+  \par\vspace{8.5pt}%
   \needspace{5\baselineskip}%
   \phantomsection
   \noindent
@@ -67,12 +67,12 @@
   \begin{minipage}[t]{\maincolumnwidth}
     {\raggedright\fontsize{12.5}{14.5}\selectfont\bfseries\color{cvblue} #1}
   \end{minipage}%
-  \par\nopagebreak\vspace{5pt}\nopagebreak%
+  \par\nopagebreak\vspace{4.5pt}\nopagebreak%
 }
 
 % Standard Item Macro (Left Column: Date/Hint, Right Column: Content)
 \newcommand{\cvitem}[2]{%
-  \vspace{3pt}%
+  \vspace{2.4pt}%
   \noindent
   \begin{minipage}[t]{\hintscolumnwidth}
     \raggedleft\small\bfseries\color{cvdark} #1
@@ -81,7 +81,7 @@
   \begin{minipage}[t]{\maincolumnwidth}
     \raggedright\sloppy\color{cvdark} #2
   \end{minipage}%
-  \par\vspace{3pt}%
+  \par\vspace{2.4pt}%
 }
 
 % Entry Macro for Roles & Experience
@@ -124,7 +124,7 @@
     \textit{Dept. of CSE, Adamas University, Kolkata} \\[2pt]
     \faPhone*~\href{tel:+919432772854}{+91-9432772854} \\
     \faEnvelope~\href{mailto:saptarshisadhuofficial@gmail.com}{saptarshisadhuofficial@gmail.com} \\
-    \faGlobe~\href{https://saptarshisadhu.co.in}{My Portfolio -- saptarshisadhu.co.in} \\[2pt]
+    \faGlobe~\href{https://saptarshisadhu.in}{My Portfolio -- saptarshisadhu.in} \\[2pt]
     \faGithub~\href{https://github.com/SAPTARSHI-coder}{GitHub} \ \
     \faLinkedin~\href{https://linkedin.com/in/saptarshi-sadhu}{LinkedIn} \ \
     \simpleicon{x}~\href{https://x.com/saptarshi_sadhu}{X} \\[2pt]
@@ -237,7 +237,7 @@
 %----------------------------------------------------------------------------------------
 \cvsection{Technical Projects}
 
-\cventry{Next.js / TS}{AICTE-VAANI EEE Workshop Portal -- Adamas University}{\href{https://aicte-eee.vercel.app/}{Live Portal (aicte-eee.vercel.app)} \ \textperiodcentered\ \ \href{https://github.com/SAPTARSHI-coder/AICTE-Website}{Combined Repo}}{Institutional Production Web App}{}{%
+\cventry{Next.js / TS}{AICTE-VAANI EEE Workshop Portal -- Adamas University}{\href{https://aicte-eee-vaani.coldempire.de/}{Live Portal (aicte-eee-vaani.coldempire.de)} \ \textperiodcentered\ \ \href{https://github.com/SAPTARSHI-coder/AICTE-Website}{Combined Repo}}{Institutional Production Web App}{}{%
 Built and deployed the official bilingual (English/Bengali) Next.js/TypeScript portal for Adamas University's AICTE-VAANI Semiconductor IC Design Workshop (05--06 Nov 2026; App ID 2218582108), with live ATAL-outage notices and backup registration management.
 }
 
@@ -249,7 +249,7 @@ Clinical decision support tool detecting Look-Alike Sound-Alike (LASA) confusabl
 Full-stack MVC civic complaint platform with role-based access, bcrypt/session authentication, Leaflet geospatial mapping, and real-time analytics.
 }
 
-\cventry{JavaScript}{SkyGlass -- Multi-Source Weather Intelligence}{\href{https://github.com/SAPTARSHI-coder/Weather-App}{GitHub Repository} \ \textperiodcentered\ \ \href{https://weather-app-by-saptarshi-sadhu.vercel.app/}{Live Demo}}{REST APIs, Express Proxy, Async JS}{}{%
+\cventry{JavaScript}{SkyGlass -- Multi-Source Weather Intelligence}{\href{https://github.com/SAPTARSHI-coder/Weather-App}{GitHub Repository} \ \textperiodcentered\ \ \href{https://weather-app.coldempire.de/}{Live Demo}}{REST APIs, Express Proxy, Async JS}{}{%
 Real-time weather and AQI dashboard fusing WeatherAPI, Open-Meteo fallback, and RainViewer radar via an Express proxy with caching and rate-limit protection.
 }
 
@@ -265,7 +265,7 @@ Open-source reference suite of 83 C++ algorithm implementations with complexity 
 \cvitem{Programming}{Python, C, C++, Java, JavaScript, TypeScript, Dart, SQL, LaTeX}
 \cvitem{Machine Learning}{PyTorch, Scikit-Learn, XGBoost, Pandas, NumPy, SciPy, Statsmodels, Time Series, NMF, Topological Data Analysis, SHAP, Local LLMs (Ollama), Knowledge Graphs}
 \cvitem{Web}{Next.js, React.js, Node.js, Express.js, FastAPI, Flutter, HTML5, CSS3, Tailwind CSS, Bootstrap, EJS, REST APIs}
-\cvitem{Databases \& DevOps}{PostgreSQL (PostGIS), MongoDB, MySQL, Redis, Supabase, Git, GitHub Actions, Docker, CI/CD Automation, Linux, Vercel, Render}
+\cvitem{Cloud, DB \& DevOps}{AWS (CLF-C02, AIF-C01), PostgreSQL (PostGIS), MongoDB, MySQL, Redis, Supabase, Git, GitHub Actions, Docker, CI/CD Automation, Linux, Vercel, Render}
 \cvitem{GIS}{Google Earth Engine, QGIS, Raster Analysis, Landsat 8/9, MODIS, Sentinel-5P, NDVI, NDBI, LST, Satellite Analytics}
 
 %----------------------------------------------------------------------------------------
@@ -325,6 +325,8 @@ Directed architecture, prototyping, and team coordination across three consecuti
 %----------------------------------------------------------------------------------------
 \cvsection{Certifications}
 
+\cvitem{Dec 2026}{\textbf{AWS Certified Cloud Practitioner (CLF-C02)} --- Amazon Web Services (\href{https://www.credly.com/badges/205faf66-4fbe-4892-a1b5-3bfecc858902}{Credly Badge} \textperiodcentered\ \href{https://www.credly.com/users/saptarshi-sadhu-coder}{All Badges})}
+\cvitem{Nov 2026}{\textbf{AWS Certified AI Practitioner (AIF-C01)} --- Amazon Web Services (\href{https://www.credly.com/badges/fd531869-f9cc-477e-95c7-0cfc8f9e52d1}{Credly Badge})}
 \cvitem{Nov 2026}{\textbf{Oracle Certified Foundations Associate -- Oracle AI Database} --- Oracle University (\href{https://catalog-education.oracle.com/ords/certview/sharebadge?id=ea2bf73bfd867dc634e8963fff37ce028f6c5a7ffc0a5d601f0dfa317ebf766a}{Verify})}
 \cvitem{Sep 2026}{\textbf{AWS Academy Graduate (Cloud Architecting, Generative AI Foundations, Cloud Foundations)} --- AWS Academy}
 \cvitem{Aug 2026}{\textbf{Oracle Certified Foundations Associate -- Agentic AI} --- Oracle University (\href{https://catalog-education.oracle.com/ords/certview/sharebadge?id=da17beb086a10f4503d4d3ec03a53a8110cb1753d854a0e08b9042aa36c29355}{Verify})}
