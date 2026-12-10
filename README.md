@@ -3,7 +3,7 @@
 [![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=LaTeX&logoColor=white)](research_cv.tex)
 [![PDF Status](https://img.shields.io/badge/Status-Compiled-success)](research_cv.pdf)
 [![CGPA](https://img.shields.io/badge/CGPA-9.24%20%2F%2010.00-blue)](https://saptarshisadhu.in)
-[![Committers.top Rank](https://img.shields.io/badge/India%20Rank-%232%20%7C%20Global%20%2329-orange)](https://committers.top/india_public)
+[![GSSoC '26](https://img.shields.io/badge/GSSoC%20'26-Rank%20%231%20Global-orange)](https://github.com/SAPTARSHI-coder/EaseMotion-css)
 
 A modern, high-impact, research-oriented **Curriculum Vitae** built from scratch using standard LaTeX packages. Engineered for applications to top-tier research institutions (*IISc, IITs, ETH Zurich, EPFL, CMU, MIT*) and PhD/Graduate admissions committees.
 
@@ -19,6 +19,7 @@ A modern, high-impact, research-oriented **Curriculum Vitae** built from scratch
 - 🐙 **GitHub**: [SAPTARSHI-coder](https://github.com/SAPTARSHI-coder)
 - 💼 **LinkedIn**: [in/saptarshi-sadhu](https://linkedin.com/in/saptarshi-sadhu)
 - 🏅 **Credly Badges**: [saptarshi-sadhu-coder](https://www.credly.com/users/saptarshi-sadhu-coder)
+- 💻 **HackerRank**: [saptarshisadhuo1](https://www.hackerrank.com/profile/saptarshisadhuo1)
 - 🆔 **ORCID**: [0009-0009-7505-1973](https://orcid.org/0009-0009-7505-1973)
 - 🎓 **Google Scholar**: [Saptarshi Sadhu](https://scholar.google.com/citations?hl=en&user=CnV674wAAAAJ)
 
@@ -54,7 +55,7 @@ Resume/
 
 ### 🌟 Open Source Leadership
 - **Lead Maintainer** of [EaseMotion CSS Framework](https://github.com/SAPTARSHI-coder/EaseMotion-css) under GirlScript Summer of Code (GSSoC '26).
-- **Ranked #2 in India & #29 Globally** on [Committers.top](https://committers.top/india_public) (`1,350+` GitHub followers).
+- **Ranked #1 Globally in GSSoC '26** (`195,050` pts out of `47,896` participants; `1,350+` GitHub followers).
 - Scaled repository to **43,900+ merged PRs, 103,000+ commits, and 980+ contributors (`1,028` unique git authors)**.
 - Deployed automated **Honeypot Sandbox System** to block spam and optimized CI/CD pipelines from 3m down to <25s.
 
@@ -64,7 +65,7 @@ Resume/
 - **Google Student Ambassador (2026, GID 3732)**: Completed all milestones through final tier.
 - **AWS College Showcase (Feb 2026)**: Top 7 selection for cloud innovation.
 - **4th Place Coding Premier League (Apr 2026)**: Algorithmic competitive programming finish.
-- **HackerRank**: **4-Star in C** | **3-Star in C++ / Problem Solving**.
+- **HackerRank** ([profile](https://www.hackerrank.com/profile/saptarshisadhuo1)): **4-Star in C** | **3-Star in C++ / Problem Solving**.
 
 ### 💼 Leadership & Service
 - **NASSCOM Certification Team Head** — Dept. of CSE, Adamas University (Aug – Sep 2026; 2,147/3,300 verified records)
