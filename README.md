@@ -55,14 +55,16 @@ Resume/
 
 ### 🌟 Open Source Leadership
 - **Lead Maintainer** of [EaseMotion CSS Framework](https://github.com/SAPTARSHI-coder/EaseMotion-css) under GirlScript Summer of Code (GSSoC '26).
-- **Ranked #1 Globally in GSSoC '26** (`195,050` pts out of `47,896` participants; `1,350+` GitHub followers).
-- Scaled repository to **43,900+ merged PRs, 103,000+ commits, and 980+ contributors (`1,028` unique git authors)**.
+- **Ranked #1 Globally in GSSoC '26** (`195,050` pts out of `47,896` participants; `1,480+` GitHub followers).
+- Scaled repository to **43,982 merged PRs, 103,060 commits and 987 contributors**.
+- Built **[README Store](https://readme-store.coldempire.de)**: 76 animated README pieces in 24 anime worlds, with a GitHub Marketplace Action.
 - Deployed automated **Honeypot Sandbox System** to block spam and optimized CI/CD pipelines from 3m down to <25s.
 
 ### ☁️ Cloud & Technical Certifications
 - **AWS Certified Cloud Practitioner (`CLF-C02`)** — Score **756 / 1000** (Dec 2026) · [Credly](https://www.credly.com/badges/205faf66-4fbe-4892-a1b5-3bfecc858902)
 - **AWS Certified AI Practitioner (`AIF-C01`)** — Score **766 / 1000** (Nov 2026) · [Credly](https://www.credly.com/badges/fd531869-f9cc-477e-95c7-0cfc8f9e52d1)
-- **Oracle Certified Foundations Associate (2×)** — OCI AI Foundations & OCI Data Science Foundations
+- **Oracle Certified Foundations Associate (2×)** — Oracle AI Database (Nov 2026) & Agentic AI (Aug 2026)
+- **The Complete SQL Bootcamp** — Udemy (Dec 2026)
 - **NPTEL IIT Kharagpur — Programming in Java** — **88% (Elite + Silver Medal)**
 
 ### 🏆 Honors & Awards

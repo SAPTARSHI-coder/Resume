@@ -55,7 +55,7 @@
 
 % Custom Section Header Command with Orphan Prevention (\needspace + \nopagebreak)
 \newcommand{\cvsection}[1]{%
-  \par\vspace{8.5pt}%
+  \par\vspace{7.2pt}%
   \needspace{5\baselineskip}%
   \phantomsection
   \noindent
@@ -86,7 +86,7 @@
 
 % Entry Macro for Roles & Experience
 \newcommand{\cventry}[6]{%
-  \vspace{4pt}%
+  \vspace{3.4pt}%
   \noindent
   \begin{minipage}[t]{\hintscolumnwidth}
     \raggedleft\small\bfseries\color{cvdark} #1
@@ -100,7 +100,7 @@
     \ifx&#5&\else, #5\fi.%
     \ifx&#6&\else\\[2.5pt]{\color{cvdark} #6}\fi
   \end{minipage}%
-  \par\vspace{4pt}%
+  \par\vspace{3.4pt}%
 }
 
 % List Formatting
@@ -226,10 +226,14 @@
 
 \cventry{Mar 2026 -- Pres.}{Lead Maintainer \& Systems Architect}{EaseMotion CSS Framework}{\href{https://github.com/SAPTARSHI-coder/EaseMotion-css}{GitHub Repository}}{}{%
 \begin{itemize}
-    \item \textbf{Global Leaderboard Rank}: Ranked \textbf{\#1 globally in GSSoC 2026} (195,050 pts out of 47,896 participants; S Tier, 16 badges) with \textbf{1,350+ GitHub followers}.
-    \item \textbf{Large-Scale Maintenance}: Scaled repository under GSSoC 2026 to \textbf{43,900+ merged PRs, 103,000+ commits, and 980+ contributors (1,028 unique git authors)}.
+    \item \textbf{Global Leaderboard Rank}: Ranked \textbf{\#1 globally in GSSoC 2026} (195,050 pts out of 47,896 participants; S Tier, 16 badges) with \textbf{1,480+ GitHub followers}.
+    \item \textbf{Large-Scale Maintenance}: Scaled repository under GSSoC 2026 to \textbf{43,982 merged PRs, 103,060 commits and 987 contributors}.
     \item \textbf{Anti-Spam \& CI/CD}: Built an automated \textbf{Honeypot Sandbox Relocation System} and optimized GitHub Actions REST/GraphQL pipelines, cutting PR validation runtime from \textbf{3 minutes to under 25 seconds}.
 \end{itemize}
+}
+
+\cventry{Dec 2026 -- Pres.}{Creator}{README Store}{\href{https://readme-store.coldempire.de/}{readme-store.coldempire.de} \ \textperiodcentered\ \ \href{https://github.com/SAPTARSHI-coder/readme-store}{GitHub}}{}{%
+76 animated README pieces in 24 anime worlds, with a command-line tool and a GitHub Marketplace Action.
 }
 
 %----------------------------------------------------------------------------------------
@@ -237,24 +241,24 @@
 %----------------------------------------------------------------------------------------
 \cvsection{Technical Projects}
 
-\cventry{Next.js / TS}{AICTE-VAANI EEE Workshop Portal -- Adamas University}{\href{https://aicte-eee-vaani.coldempire.de/}{Live Portal (aicte-eee-vaani.coldempire.de)} \ \textperiodcentered\ \ \href{https://github.com/SAPTARSHI-coder/AICTE-Website}{Combined Repo}}{Institutional Production Web App}{}{%
+\cventry{Next.js / TS}{AICTE-VAANI EEE Workshop Portal -- Adamas University}{\href{https://aicte-eee-vaani.coldempire.de/}{Live Portal (aicte-eee-vaani.coldempire.de)}}{Institutional Production Web App}{}{%
 Built and deployed the official bilingual (English/Bengali) Next.js/TypeScript portal for Adamas University's AICTE-VAANI Semiconductor IC Design Workshop (05--06 Nov 2026; App ID 2218582108), with live ATAL-outage notices and backup registration management.
 }
 
 \cventry{Healthcare AI}{LASA Drug Error Prevention System}{\href{https://github.com/SAPTARSHI-coder/lasa-drug-error-detection}{GitHub Repository} \ \textperiodcentered\ \ \href{https://ai-based-detection-of-confusable-drug.onrender.com/}{Live Demo}}{Python, NLP, Speech Recognition}{}{%
-Clinical decision support tool detecting Look-Alike Sound-Alike (LASA) confusable drug names using phonetic similarity, NLP pipelines, and speech recognition (\textbf{AUC-ROC 0.9628}).
+Clinical decision support tool detecting Look-Alike Sound-Alike (LASA) confusable drug names using phonetic similarity, NLP pipelines, and speech recognition (\textbf{AUC-ROC 0.971}).
 }
 
 \cventry{Full-Stack}{CivicIssue Dashboard}{\href{https://github.com/SAPTARSHI-coder/civicissue-dashboard}{GitHub Repository} \ \textperiodcentered\ \ \href{https://civicissue-dashboard.onrender.com}{Live Demo}}{Node.js, Express, Supabase, Leaflet}{}{%
-Full-stack MVC civic complaint platform with role-based access, bcrypt/session authentication, Leaflet geospatial mapping, and real-time analytics.
+Full-stack MVC civic complaint platform with role-based access, Supabase authentication with Google sign-in, Leaflet geospatial mapping, and real-time analytics.
 }
 
 \cventry{JavaScript}{SkyGlass -- Multi-Source Weather Intelligence}{\href{https://github.com/SAPTARSHI-coder/Weather-App}{GitHub Repository} \ \textperiodcentered\ \ \href{https://weather-app.coldempire.de/}{Live Demo}}{REST APIs, Express Proxy, Async JS}{}{%
 Real-time weather and AQI dashboard fusing WeatherAPI, Open-Meteo fallback, and RainViewer radar via an Express proxy with caching and rate-limit protection.
 }
 
-\cventry{C++ / Systems}{DAA Master Collection \& Core CS Curricula}{\href{https://github.com/SAPTARSHI-coder/DAA-Master-Collection}{DAA (83 Algos)} \ \textperiodcentered\ \ \href{https://github.com/SAPTARSHI-coder/CPP-FULL-COURSE}{C++17 (59 Topics)} \ \textperiodcentered\ \ \href{https://github.com/SAPTARSHI-coder/JAVA-FULL-COURSE}{Java (112 Topics)}}{Algorithms \& Systems Foundations}{}{%
-Open-source reference suite of 83 C++ algorithm implementations with complexity analysis alongside structured C++17 and Core Java curricula.
+\cventry{C++ / Systems}{DAA Master Collection \& Core CS Curricula}{\href{https://github.com/SAPTARSHI-coder/DAA-Master-Collection}{DAA (83 Algos)} \ \textperiodcentered\ \ \href{https://github.com/SAPTARSHI-coder/CPP-FULL-COURSE}{C++17 (59 Topics)}}{Algorithms \& Systems Foundations}{}{%
+Open-source reference suite of 83 C++ algorithm implementations with complexity analysis alongside a structured C++17 course.
 }
 
 %----------------------------------------------------------------------------------------
@@ -326,6 +330,7 @@ Directed architecture, prototyping, and team coordination across three consecuti
 \cvsection{Certifications}
 
 \cvitem{Dec 2026}{\textbf{AWS Certified Cloud Practitioner (CLF-C02)} --- Amazon Web Services (\href{https://www.credly.com/badges/205faf66-4fbe-4892-a1b5-3bfecc858902}{Credly Badge} \textperiodcentered\ \href{https://www.credly.com/users/saptarshi-sadhu-coder}{All Badges})}
+\cvitem{Dec 2026}{\textbf{The Complete SQL Bootcamp} --- Udemy (\href{https://ude.my/UC-f1fa00ad-ed09-4f8a-bb55-c5e5e2eb61ee}{Verify})}
 \cvitem{Nov 2026}{\textbf{AWS Certified AI Practitioner (AIF-C01)} --- Amazon Web Services (\href{https://www.credly.com/badges/fd531869-f9cc-477e-95c7-0cfc8f9e52d1}{Credly Badge})}
 \cvitem{Nov 2026}{\textbf{Oracle Certified Foundations Associate -- Oracle AI Database} --- Oracle University (\href{https://catalog-education.oracle.com/ords/certview/sharebadge?id=ea2bf73bfd867dc634e8963fff37ce028f6c5a7ffc0a5d601f0dfa317ebf766a}{Verify})}
 \cvitem{Sep 2026}{\textbf{AWS Academy Graduate (Cloud Architecting, Generative AI Foundations, Cloud Foundations)} --- AWS Academy}
