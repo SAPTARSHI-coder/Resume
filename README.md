@@ -19,7 +19,7 @@ A modern, high-impact, research-oriented **Curriculum Vitae** built from scratch
 - 🐙 **GitHub**: [SAPTARSHI-coder](https://github.com/SAPTARSHI-coder)
 - 💼 **LinkedIn**: [in/saptarshi-sadhu](https://linkedin.com/in/saptarshi-sadhu)
 - 🏅 **Credly Badges**: [saptarshi-sadhu](https://www.credly.com/users/saptarshi-sadhu)
-- 💻 **HackerRank**: [saptarshisadhuo1](https://www.hackerrank.com/profile/saptarshisadhuo1)
+- 💻 **HackerRank**: [saptarshisadhu](https://www.hackerrank.com/profile/saptarshisadhu)
 - 🆔 **ORCID**: [0009-0009-7505-1973](https://orcid.org/0009-0009-7505-1973)
 - 🎓 **Google Scholar**: [Saptarshi Sadhu](https://scholar.google.com/citations?hl=en&user=CnV674wAAAAJ)
 
@@ -73,7 +73,7 @@ Resume/
 - **Google Student Ambassador (2026, GID 3732)**: Completed all milestones through final tier.
 - **AWS College Showcase (Feb 2026)**: Top 7 selection for cloud innovation.
 - **4th Place Coding Premier League (Apr 2026)**: Algorithmic competitive programming finish.
-- **HackerRank** ([profile](https://www.hackerrank.com/profile/saptarshisadhuo1)): **4-Star in C** | **3-Star in C++ / Problem Solving**.
+- **HackerRank** ([profile](https://www.hackerrank.com/profile/saptarshisadhu)): **4-Star in C** | **3-Star in C++ / Problem Solving**.
 
 ### 💼 Leadership & Service
 - **NASSCOM Certification Team Head** — Dept. of CSE, Adamas University (Aug – Sep 2026; 2,147/3,300 verified records)
