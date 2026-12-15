@@ -18,7 +18,7 @@ A modern, high-impact, research-oriented **Curriculum Vitae** built from scratch
 - 🌐 **Portfolio**: [saptarshisadhu.in](https://saptarshisadhu.in)
 - 🐙 **GitHub**: [SAPTARSHI-coder](https://github.com/SAPTARSHI-coder)
 - 💼 **LinkedIn**: [in/saptarshi-sadhu](https://linkedin.com/in/saptarshi-sadhu)
-- 🏅 **Credly Badges**: [saptarshi-sadhu-coder](https://www.credly.com/users/saptarshi-sadhu-coder)
+- 🏅 **Credly Badges**: [saptarshi-sadhu](https://www.credly.com/users/saptarshi-sadhu)
 - 💻 **HackerRank**: [saptarshisadhuo1](https://www.hackerrank.com/profile/saptarshisadhuo1)
 - 🆔 **ORCID**: [0009-0009-7505-1973](https://orcid.org/0009-0009-7505-1973)
 - 🎓 **Google Scholar**: [Saptarshi Sadhu](https://scholar.google.com/citations?hl=en&user=CnV674wAAAAJ)
