@@ -55,7 +55,7 @@ Resume/
 
 ### 🌟 Open Source Leadership
 - **Lead Maintainer** of [EaseMotion CSS Framework](https://github.com/SAPTARSHI-coder/EaseMotion-css) under GirlScript Summer of Code (GSSoC '26).
-- **Ranked #1 Globally in GSSoC '26** (`195,050` pts out of `47,896` participants; `1,480+` GitHub followers).
+- **Ranked #1 Globally in GSSoC '26** (`195,050` pts out of `47,896` participants; `1,500+` GitHub followers).
 - Scaled repository to **43,982 merged PRs, 103,060 commits and 987 contributors**.
 - Built **[README Store](https://readme-store.coldempire.de)**: 76 animated README pieces in 24 anime worlds, with a GitHub Marketplace Action.
 - Deployed automated **Honeypot Sandbox System** to block spam and optimized CI/CD pipelines from 3m down to <25s.
