@@ -70,9 +70,9 @@ Resume/
 ### 🏆 Honors & Awards
 - **Odoo 24-Hour Hackathon (Aug 2026)**: Top 5 finalist team.
 - **ACM India Summer School at IISc Bengaluru (July 2026)**: Selected national participant on Edge AI and Robotics.
-- **Google Student Ambassador (2026, GID 3732)**: Completed all milestones through final tier.
-- **AWS College Showcase (Feb 2026)**: Top 7 selection for cloud innovation.
-- **4th Place Coding Premier League (Apr 2026)**: Algorithmic competitive programming finish.
+- **Google Student Ambassador (May 2026 – Present, GID 3732)**: Completed every Semester 1 milestone (Certificate of Recognition, Nov 2026).
+- **AWS Project Showcase (2025)**: One of seven projects selected at Adamas University.
+- **4th Place Coding Premier League (Mar 2026)**: Algorithmic competitive programming at Signifiya 2026, the technical fest of Adamas University.
 - **HackerRank** ([profile](https://www.hackerrank.com/profile/saptarshisadhu)): **4-Star in C** | **3-Star in C++ / Problem Solving**.
 
 ### 💼 Leadership & Service
